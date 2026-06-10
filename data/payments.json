@@ -1,0 +1,13 @@
+[
+  {
+    "id": "pay-100",
+    "courseId": "evaluacion-aprendizaje",
+    "courseName": "Evaluación del Aprendizaje",
+    "amount": 950,
+    "reference": "124567890",
+    "method": "Transferencia",
+    "status": "Validado",
+    "receiptName": "pago-evaluacion.pdf",
+    "createdAt": "2026-05-24"
+  }
+]

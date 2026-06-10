@@ -1,0 +1,57 @@
+[
+  {
+    "id": "diseno-instruccional",
+    "name": "Diseño Instruccional",
+    "description": "Aprende a diseñar experiencias de aprendizaje centradas en el estudiante, con estrategias practicas para el aula universitaria.",
+    "instructor": "Mtra. Andrea Garcia",
+    "date": "2026-06-15",
+    "duration": "20 horas",
+    "modality": "En linea",
+    "seats": 12,
+    "fee": 1200
+  },
+  {
+    "id": "evaluacion-aprendizaje",
+    "name": "Evaluación del Aprendizaje",
+    "description": "Construye instrumentos de evaluación formativa y sumativa para medir el logro de competencias.",
+    "instructor": "Dr. Ricardo Molina",
+    "date": "2026-06-22",
+    "duration": "16 horas",
+    "modality": "Presencial",
+    "seats": 8,
+    "fee": 950
+  },
+  {
+    "id": "competencias-docentes",
+    "name": "Competencias Docentes",
+    "description": "Fortalece la planeación, comunicación y acompañamiento académico para docentes universitarios.",
+    "instructor": "Mtra. Elena Reyes",
+    "date": "2026-06-24",
+    "duration": "24 horas",
+    "modality": "Híbrido",
+    "seats": 15,
+    "fee": 1350
+  },
+  {
+    "id": "tic-educacion",
+    "name": "TIC en la Educación",
+    "description": "Integra herramientas digitales, recursos abiertos y entornos virtuales en tu práctica docente.",
+    "instructor": "Ing. Daniel Soto",
+    "date": "2026-07-04",
+    "duration": "18 horas",
+    "modality": "En linea",
+    "seats": 10,
+    "fee": 1100
+  },
+  {
+    "id": "inclusion-academica",
+    "name": "Inclusión y Accesibilidad Académica",
+    "description": "Diseña experiencias inclusivas con criterios de accesibilidad, acompañamiento y evaluación justa.",
+    "instructor": "Dra. Paola Diaz",
+    "date": "2026-07-12",
+    "duration": "14 horas",
+    "modality": "Híbrido",
+    "seats": 9,
+    "fee": 980
+  }
+]
