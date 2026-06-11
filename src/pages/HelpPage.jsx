@@ -3,15 +3,15 @@ import { ChevronDown, Headset, Mail, Phone, ShieldQuestion } from "lucide-react"
 
 const faq = [
   {
-    title: "Como me inscribo a un curso?",
+    title: "Cómo me inscribo a un curso?",
     body: "Ingresa al módulo Cursos Disponibles, selecciona un curso y confirma la inscripción desde el detalle.",
   },
   {
-    title: "Que hago si mi pago no aparece validado?",
+    title: "Qué hago si mi pago no aparece validado?",
     body: "Registra de nuevo tu referencia y vuelve a cargar el comprobante. El prototipo mostrara el cambio de estado inmediatamente.",
   },
   {
-    title: "Donde descargo mis constancias?",
+    title: "Dónde descargo mis constancias?",
     body: "En la sección Constancias podras simular la descarga PDF de cada curso aprobado.",
   },
 ];

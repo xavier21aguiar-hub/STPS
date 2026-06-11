@@ -1,5 +1,5 @@
 import { BookOpenCheck, GraduationCap, ShieldCheck } from "lucide-react";
-import logo from "../assets/stps-mark.svg";
+import logo from "../assets/stps_logo.jpg";
 
 const highlights = [
   {

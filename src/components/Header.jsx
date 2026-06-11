@@ -13,7 +13,7 @@ export function Header({ onOpenSidebar }) {
           onClick={onOpenSidebar}
           className="btn-secondary lg:hidden"
         >
-          Menu
+          Menú
         </button>
         <div>
           <p className="text-sm text-slate-500">Bienvenido</p>

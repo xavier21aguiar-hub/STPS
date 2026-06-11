@@ -1,6 +1,6 @@
 import { LogOut, Menu, X } from "lucide-react";
 import { NavLink } from "react-router-dom";
-import logo from "../assets/stps-mark.svg";
+import logo from "../assets/stps_logo.jpg";
 import { sidebarItems } from "../utils/constants";
 
 function linkClass(isActive, collapsed) {
